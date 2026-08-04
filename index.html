@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XRD Toolkit — Offline XRD Analysis Tools</title>
+<meta name="description" content="A set of offline, single-file, zero-dependency HTML tools for powder X-ray diffraction data analysis, by PENG (Andy Peng).">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--ink:#182230;--muted:#607086;--line:#dfe6ef;--blue:#2563eb;--violet:#7c3aed;--green:#0f9d58;--orange:#d97706;--red:#dc2626}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Segoe UI","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 60px}
+header{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;border-radius:16px;padding:34px 36px;margin-bottom:22px;box-shadow:0 10px 28px #2563eb33}
+h1{font-size:30px;margin:0 0 6px;letter-spacing:.3px}
+header p{margin:4px 0;opacity:.93}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.badge{border:1px solid #ffffff66;background:#ffffff1f;border-radius:999px;padding:3px 11px;font-size:12.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 3px #1020400b}
+h2{font-size:19px;margin:0 0 14px;display:flex;gap:9px;align-items:center}
+h3{font-size:15px;margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px 22px;display:flex;flex-direction:column;gap:9px;box-shadow:0 1px 3px #1020400b;transition:transform .12s ease,box-shadow .12s ease}
+.tool:hover{transform:translateY(-2px);box-shadow:0 8px 20px #10204014}
+.tool .ico{font-size:26px}
+.tool .name{font-size:17px;font-weight:700}
+.tool .desc{font-size:13.5px;color:var(--muted);flex:1}
+.pub{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;background:#eaf7ef;color:var(--green)}
+.pri{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;background:#fff5e5;color:var(--orange)}
+.tool a.btn{display:inline-block;text-decoration:none;font-size:13px;font-weight:600;padding:8px 14px;border-radius:8px;margin:3px 6px 0 0}
+a.demo{background:var(--blue);color:#fff}
+a.repo{background:#edf1f6;color:#334155}
+a.demo:hover{background:#1d4ed8}a.repo:hover{background:#e0e7ef}
+.note{background:#fff6e6;border-left:4px solid var(--orange);padding:10px 14px;border-radius:8px;font-size:13px;margin:10px 0}
+.small{font-size:12.5px;color:var(--muted)}
+ul{margin:6px 0;padding-left:22px}li{margin:4px 0}
+footer{text-align:center;color:var(--muted);font-size:12.5px;padding-top:10px}
+footer a{color:var(--blue);text-decoration:none}
+@media(max-width:640px){.wrap{padding:14px 10px 40px}header{padding:24px 20px}h1{font-size:24px}}
+</style></head>
+<body><div class="wrap">
+<header>
+  <h1>XRD Toolkit</h1>
+  <p>Offline, single-file XRD analysis tools · zero dependencies · data never leaves your browser</p>
+  <p>Powder X-ray diffraction utilities for materials research — format conversion, crystallite size, and PtCo L1₀ ordering degree.</p>
+  <div class="badges"><span class="badge">✓ 3 tools</span><span class="badge">✓ Single-file HTML</span><span class="badge">✓ Zero dependencies</span><span class="badge">✓ MIT License</span></div>
+</header>
+
+<section class="card">
+  <h2>Tools</h2>
+  <div class="grid">
+
+    <div class="tool">
+      <div class="ico">🔁</div>
+      <div class="name">XRD-FileConventor</div>
+      <span class="pub">PUBLIC</span>
+      <div class="desc">Convert between powder XRD data formats — <code>.xy .xye .csv .txt .dat .asc .ras .json</code> and generic two-column text — entirely in the browser.</div>
+      <div><a class="btn demo" href="demos/fileconventor/" target="_blank" rel="noopener">▶ Live demo</a><a class="btn repo" href="https://github.com/ANDYPENG09/XRD-FileConventor" target="_blank" rel="noopener">Repository</a></div>
+    </div>
+
+    <div class="tool">
+      <div class="ico">📏</div>
+      <div class="name">XRD-Scherrer</div>
+      <span class="pri">PRIVATE</span>
+      <div class="desc">Coherently diffracting domain size from XRD peak broadening (Scherrer equation) — single &amp; multi-peak modes, instrumental-broadening correction, and a PtCo empirical (220) integral mode.</div>
+      <div><a class="btn repo" href="https://github.com/ANDYPENG09/XRD-Scherrer" target="_blank" rel="noopener">Repository</a></div>
+    </div>
+
+    <div class="tool">
+      <div class="ico">🔷</div>
+      <div class="name">XRD-PtCoOrdering</div>
+      <span class="pri">PRIVATE</span>
+      <div class="desc">Chemical long-range ordering degree of PtCo L1₀ alloys — side-window baseline + single-Gaussian fit for (110)/(111), SNIP + double-Gaussian deconvolution for the overlapping (200)/(002).</div>
+      <div><a class="btn repo" href="https://github.com/ANDYPENG09/XRD-PtCoOrdering" target="_blank" rel="noopener">Repository</a></div>
+    </div>
+
+  </div>
+  <div class="note">The two analysis tools are currently <b>private</b>; their live demos will appear here once the repositories are made public. Repository links work for the owner now.</div>
+</section>
+
+<section class="card">
+  <h2>Why a toolkit</h2>
+  <ul>
+    <li><b>One URL for the whole set</b> — this page is served by GitHub Pages at <code>andypeng09.github.io/xrd-toolkit</code>.</li>
+    <li><b>Each tool stays independent</b> — separate repositories keep history, issues, and stars clean; each is a self-contained single file you can reuse anywhere.</li>
+    <li><b>Research-grade methods</b> — Scherrer equation, SNIP morphological baseline, Levenberg–Marquardt fitting, and Gaussian deconvolution implemented from scratch (see each repo for references).</li>
+    <li><b>Private-by-default data</b> — all processing is local; no data is uploaded anywhere.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>License</h2>
+  <p class="small">All tools are released under the <b>MIT License</b> © 2026 PENG (Andy Peng). Full license and copyright audit documents ship with each repository.</p>
+</section>
+
+<footer>XRD Toolkit · by <a href="https://github.com/ANDYPENG09" target="_blank" rel="noopener">PENG (Andy Peng)</a> · GitHub @ANDYPENG09 · MIT License</footer>
+</div></body></html>
