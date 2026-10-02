@@ -1,29 +1,19 @@
 # XRD Toolkit
 
-A central showcase for a set of **offline, single-file, zero-dependency HTML tools**
-for powder X-ray diffraction (XRD) data analysis, by PENG (Andy Peng).
+One entry point for offline, single-file XRD tools. All three repositories are public; input data are processed locally in your browser.
 
-## Tools
+**[Open the toolkit](https://andypeng09.github.io/xrd-toolkit/)**
 
-| Tool | Purpose | Status |
+| Tool | Use | Open |
 |---|---|---|
-| [XRD-FileConventor](https://github.com/ANDYPENG09/XRD-FileConventor) | XRD data format conversion | Public |
-| [XRD-Scherrer](https://github.com/ANDYPENG09/XRD-Scherrer) | Crystallite size (Scherrer + PtCo 220 empirical) | Public |
-| [XRD-PtCoOrdering](https://github.com/ANDYPENG09/XRD-PtCoOrdering) | PtCo L1₀ ordering degree + (200)/(002) deconvolution | Public |
+| [XRD-FileConventor](https://github.com/ANDYPENG09/XRD-FileConventor) | Rigaku / Bruker / Jade format conversion | [Converter](https://andypeng09.github.io/xrd-toolkit/demos/fileconventor/) |
+| [XRD-Scherrer](https://github.com/ANDYPENG09/XRD-Scherrer) | Domain size; isotropic Williamson–Hall; v1.1.0 | [Size analysis](https://andypeng09.github.io/xrd-toolkit/demos/scherrer/) |
+| [XRD-PtCoOrdering](https://github.com/ANDYPENG09/XRD-PtCoOrdering) | Empirical relative index / calibrated long-range S; v1.1.0 | [Ordering analysis](https://andypeng09.github.io/xrd-toolkit/demos/ordering/) |
 
-## Structure
+Related: [PEMFC electrochemistry workbench](https://andypeng09.github.io/PEMFC-Electrocatalyst-Activity-Analyzer/) · [BO experiment planner](https://github.com/ANDYPENG09/bayesian-optimization-electrocatalyst).
 
-```
-index.html                 — showcase landing page (this page)
-```
+## Maintain the demo copies
 
-## Notes
+Each analysis demo is a byte-identical copy of the source repository's standalone HTML. `demo-manifest.json` records its source commit and SHA-256. When updating a tool, copy its HTML here and update the manifest. CI checks file hashes and local navigation targets. The existing GitHub Pages branch configuration publishes the landing page and copies together; no application build or data service is needed. Keep the existing source/visibility settings.
 
-- All processing runs locally in the browser; no data is uploaded.
-- All three tools are public and available from their repositories.
-- Each tool is MIT-licensed. See the individual repositories for their
-  `LICENSE` and `LICENSE_AUDIT.md`.
-
-## License
-
-MIT © 2026 PENG (Andy Peng)
+MIT © 2026 Yu Peng. Each tool's source repository includes its license and methodology documentation.

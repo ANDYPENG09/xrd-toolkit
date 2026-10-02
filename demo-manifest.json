@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "demos": [
+    {
+      "path": "demos/fileconventor/index.html",
+      "source_repository": "ANDYPENG09/XRD-FileConventor",
+      "source_file": "XRD-FileConventor.html",
+      "source_commit": "a9722a1aacd274fd6e7184a75e4c2eb10c6278c7",
+      "sha256": "d9e5b88495af585a661bb0d56c20f7719a72913b2fc874b32f411b6413442e99"
+    },
+    {
+      "path": "demos/ordering/index.html",
+      "source_repository": "ANDYPENG09/XRD-PtCoOrdering",
+      "source_file": "index.html",
+      "source_commit": "33a4c50c18ae50963b765cc53796d7243a4cfb26",
+      "sha256": "07e0efb977bcc4a4852e4cd901718f1b8d4d129bb94ca66f47f76d6513c9afdd"
+    },
+    {
+      "path": "demos/scherrer/index.html",
+      "source_repository": "ANDYPENG09/XRD-Scherrer",
+      "source_file": "index.html",
+      "source_commit": "9935f2c45ee808cbc369c8797d8994c65d368b22",
+      "sha256": "1afb0bf51ca8108ea07bf7b128c87741b247a11d85ffda67f772708f2b7547f3"
+    }
+  ]
+}
